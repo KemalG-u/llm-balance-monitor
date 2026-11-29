@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "llm-balance-monitor"
+abstract: "Daily balance check for DeepSeek, Moonshot and OpenRouter API credit, with JSON history and threshold warnings."
+type: software
+authors:
+  - name: "Kemal (KarıncaAI)"
+license: Apache-2.0
+repository-code: "https://github.com/KemalG-u/llm-balance-monitor"
+url: "https://github.com/KemalG-u/llm-balance-monitor"
+keywords:
+  - llm
+  - api-credit
+  - balance
+  - monitoring
+  - deepseek
+  - moonshot
+  - openrouter
+  - typescript
